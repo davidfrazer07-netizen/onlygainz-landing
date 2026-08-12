@@ -4,7 +4,10 @@
   Hero: scroll-scrubbed morph video (48 embedded frames). Live demo: Groq vision
   (paste key, stored in localStorage) with simulated fallback. Self-contained
   except Google Fonts + optional Groq API calls.
-  TODO (Dave): global find-and-replace APP_STORE_LINK_HERE (6 links: nav, floating button, 3 pricing CTAs, footer).
+  TODO (Dave): global find-and-replace APP_STORE_LINK_HERE (3 links left: nav, floating button, footer) once the App Store listing is live.
+  Pricing section (2026-08-12): removed the $0/$12/$39 tiers and their APP_STORE_LINK_HERE CTAs — Apple flagged them under
+  Guideline 3.1.1 since none of that exists as an actual In-App Purchase in the app yet. Re-add real tiers only once
+  matching IAP products exist in App Store Connect (see docs/backend/DEPLOY.md in the app repo).
 -->
 <html lang="en">
 <head>
@@ -458,17 +461,11 @@ footer small{display:block;margin-top:26px;color:var(--muted);font-size:12px}
 <!-- PRICING -->
 <section class="block" id="pricing">
   <div class="center reveal"><span class="eyebrow">/ Pricing</span>
-    <h2 class="sec">Pay for the push.<br><span class="stroke">Not the app.</span></h2></div>
+    <h2 class="sec">Free right now.<br><span class="stroke">Premium coming soon.</span></h2></div>
   <div class="plans stag">
-    <div class="plan"><div class="nm">Starter</div><div class="pr">$0<small> / forever</small></div>
-      <ul><li>AI food scanner (10/mo)</li><li>Body comp calculator</li><li>Basic training logger</li><li>Community access</li></ul>
-      <a class="mag" href="https://APP_STORE_LINK_HERE">Start Free</a></div>
-    <div class="plan feat"><div class="nm">Pro</div><div class="pr">$12<small> / month</small></div>
-      <ul><li>Unlimited AI food scans</li><li>Health-adaptive meal plans</li><li>Full training logger + RPE</li><li>Transformation timeline</li><li>1:1 monthly coach check-in</li></ul>
-      <a class="mag" href="https://APP_STORE_LINK_HERE">Go Pro</a></div>
-    <div class="plan"><div class="nm">Elite</div><div class="pr">$39<small> / month</small></div>
-      <ul><li>Everything in Pro</li><li>Weekly coach video calls</li><li>Custom macro adjustments</li><li>Priority AI response</li><li>Blood-work integration</li></ul>
-      <a class="mag" href="https://APP_STORE_LINK_HERE">Level Up</a></div>
+    <div class="plan feat"><div class="nm">OnlyGainz</div><div class="pr">Free</div>
+      <ul><li>AI food scanner</li><li>Body comp calculator</li><li>Full training logger</li><li>AI coach</li><li>Community access</li></ul>
+    </div>
   </div>
 </section>
 <hr class="divider">
